@@ -28,3 +28,7 @@ __MACOSX/
 # Caché de bytecode generada al importar módulos
 __pycache__/
 *.pyc
+
+
+# --- Jupyter ---
+.ipynb_checkpoints/
