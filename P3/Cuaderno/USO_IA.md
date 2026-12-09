@@ -32,10 +32,12 @@ escribid esa frase.
 
 ## Declaración
 
+
 | Herramienta o servicio | Propósito | Ficheros o secciones afectados | Cómo se comprobó el resultado |
 |---|---|---|---|
-| *(p. ej. Claude)* | *(p. ej. depurar un error de matplotlib)* | *(p. ej. Ejercicio 5(b), el método `fit`)* | *(p. ej. volvimos a ejecutar la celda y comprobamos que el caso particular con alfa enorme coincide con el árbol de medias)* |
-| | | | |
+| Gemini | Proponer ideas de diseño y mejoras para el árbol regresor propio (`Arbol_latencias`, inspirado en M5: modelos `Ridge` locales en las hojas con selección SVD-LOO, divisiones `linear_loo`, agregación por mediana y ponderación por MAD de las 5 ejecuciones repetidas, poda `ccp_alpha` y suavizado selectivo) e ingeniería de características físicas del almacenamiento | Ejercicio 5(a) y 5(b), clase `Arbol_latencias` y función `construir_features` | Superó todas las pruebas de `comprobar_estimador` (`TODO CORRECTO`), reprodujo exactamente a `DecisionTreeRegressor` al desactivar las modificaciones y redujo el `MAE_log` medio en validación cruzada agrupada (`GroupKFold`) de `0.1695` a `0.0625` |
+| Gemini | Ayudar a estructurar y generar el código de visualización de la búsqueda de hiperparámetros por fases, las curvas de comparación frente al árbol base CART y las tablas resumen de resultados | Ejercicio 5(c), celdas de código de búsqueda y gráficas comparativas (`df_busqueda`, `df_base`, `comparativa_5c`) | Se ejecutaron las celdas verificando que las gráficas coincidieran con los valores de `df_busqueda` y `comparativa_5c`, sin solapamientos en etiquetas ni errores de dimensiones |
+| ChatGPT | Ayudar a redactar y estructurar en limpio las explicaciones teóricas, justificaciones de diseño e interpretación de resultados en celdas Markdown | Ejercicio 5(a), 5(b) y 5(c) (celdas Markdown de diseño, verificación y análisis de hiperparámetros) | Se revisó manualmente cada apartado comprobando que la terminología, las fórmulas en LaTeX y los hiperparámetros y métricas citados coincidieran exactamente con el código y las tablas ejecutadas |
 
 ## Lo que sigue siendo vuestro
 
