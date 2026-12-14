@@ -46,6 +46,7 @@ escribid esa frase.
 | Claude (Anthropic), chat | Depurar el código de los Ejercicios 2 y 3(a, b): pipelines, validación cruzada, regla de elección de hiperparámetros | Ejercicio 2 (a, b, c) y Ejercicio 3 (a, b): Sugerencias de código | Ejecutamos el cuaderno de arriba abajo con nuestros datos y corregimos los errores que salieron; revisamos el código antes de usarlo; aplicamos la regla de elección a mano sobre las tablas |
 | Claude (Anthropic), chat | Ayuda con los borradores de los análisis a partir de las salidas que le pasamos | Celdas Markdown de los Ejercicios 2 y 3(a, b) | Contrastamos cada cifra con la salida de su celda; corregimos lo que no coincidía y completamos los huecos con nuestros resultados |
 | Claude (Anthropic), chat | Consultas puntuales de conceptos (escalado en la regresión logística, poda de árboles, comportamiento numérico de scikit-learn) | Texto de los apartados 2(a) y 3(a) | Contrastamos con los apuntes y la documentación de scikit-learn |
+| Gemini | Ayuda para recuperar y ordenar los nombres de las características tras `ColumnTransformer` y `PolynomialFeatures` (`get_feature_names_out`, `base_cols` y `feat_names`) | Ejercicio 1(c) (extracción de nombres de variables del modelo de latencia) | Ejecutando el código en el cuaderno y comprobando que la longitud y el orden de `feat_names` coincidían con las columnas de entrada del estimador de `Ridge` y con los coeficientes extraídos |
 
 ## Lo que sigue siendo vuestro
 
